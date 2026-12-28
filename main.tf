@@ -9,8 +9,8 @@ terraform {
   }
 
   backend "s3" {
-    bucket       = "wk11/run01/terraform.tfstate"
-    key          = "actions/state"
+    bucket       = "seir-tfstate-650589744522-jonathanaustin01"
+    key          = "wk11/run01/terraform.tfstate"
     region       = "us-east-2"
     use_lockfile = true
     encrypt      = true
