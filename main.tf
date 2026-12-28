@@ -9,7 +9,7 @@ terraform {
   }
 
   backend "s3" {
-    bucket       = "terraform-state-aaronmcd"
+    bucket       = "wk11/run01/terraform.tfstate"
     key          = "actions/state"
     region       = "us-east-2"
     use_lockfile = true
@@ -19,7 +19,7 @@ terraform {
 
 # Configure the AWS Provider
 provider "aws" {
-  region = "us-east-1"
+  region = "eu-west-1"
 }
 
 # Create a VPC
